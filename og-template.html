@@ -1,0 +1,67 @@
+<!doctype html>
+<!-- Template used to render assets/og.jpg (1200x630). Not linked from the site. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face {
+    font-family: "Outfit";
+    font-weight: 300 700;
+    src: url("assets/outfit-latin.woff2") format("woff2");
+  }
+  * { margin: 0; box-sizing: border-box; }
+  body { width: 1200px; height: 630px; overflow: hidden; font-family: "Outfit", sans-serif; }
+  .card {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    background: url("assets/hero-poster.jpg") center / cover no-repeat #101010;
+    display: grid;
+    place-items: center;
+    isolation: isolate;
+  }
+  .scrim {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background:
+      radial-gradient(ellipse at 50% 45%, rgb(13 13 13 / 0.25) 0%, rgb(13 13 13 / 0.72) 75%, rgb(13 13 13 / 0.9) 100%);
+  }
+  .beam {
+    position: absolute;
+    inset-inline: 0;
+    top: 452px;
+    height: 110px;
+    z-index: 2;
+    background: linear-gradient(to bottom, transparent, rgb(244 169 3 / 0.14) 55%, transparent 100%);
+    border-bottom: 1px solid rgb(244 169 3 / 0.35);
+  }
+  .inner {
+    position: relative;
+    z-index: 3;
+    display: grid;
+    justify-items: center;
+    gap: 34px;
+    transform: translateY(-12px);
+  }
+  .inner img { width: 460px; filter: drop-shadow(0 6px 30px rgb(0 0 0 / 0.55)); }
+  .tagline {
+    color: #f3f0e9;
+    font-size: 44px;
+    font-weight: 550;
+    letter-spacing: -0.02em;
+  }
+  .tagline span { color: #f4a903; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="scrim"></div>
+    <div class="beam"></div>
+    <div class="inner">
+      <img src="assets/PropertyScanner_dark.svg" alt="Property Scanner" />
+      <p class="tagline">Say it once. <span>We find your home.</span></p>
+    </div>
+  </div>
+</body>
+</html>

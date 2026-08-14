@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Property Scanner · Say it once. We find your home.</title>
+  <meta name="description" content="Describe your home once and Property Scanner keeps searching the UK for you. Ranked by fit, never by fees. Be one of the first 100 members." />
+  <!-- Update the og:image / og:url domain once the custom domain is live -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Property Scanner" />
+  <meta property="og:description" content="Say it once. We do the searching. Be one of the first 100 in the UK." />
+  <meta property="og:image" content="https://property-scanner-website.vercel.app/assets/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Property Scanner" />
+  <meta name="twitter:description" content="Say it once. We do the searching. Be one of the first 100 in the UK." />
+  <meta name="twitter:image" content="https://property-scanner-website.vercel.app/assets/og.jpg" />
+  <meta name="theme-color" content="#0d0d0d" />
+  <link rel="icon" href="assets/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preload" href="assets/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto"
+           poster="assets/hero-poster.jpg" aria-hidden="true">
+      <source src="assets/hero.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="hero-radar" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <img class="hero-logo" src="assets/PropertyScanner_dark.svg" alt="Property Scanner" width="420" height="147" />
+      <h1 class="hero-headline">Say it once.<br />We find your home.</h1>
+      <p class="hero-sub">Describe the home you want. Property Scanner keeps searching the UK until it appears.</p>
+      <a class="btn btn-primary" href="#join">Join the first 100</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ SAY IT ONCE ============ -->
+    <section class="section say-once">
+      <div class="container split">
+        <div class="split-copy reveal">
+          <h2>You shouldn't have to run the same search every morning.</h2>
+          <p>Other property sites make you come back, refresh, and re-filter every day. On Property Scanner you tell us once what home you're looking for, in your own words.</p>
+          <p>From that moment we scan every new listing, every day, and bring the right ones to you. You stop searching. We don't.</p>
+        </div>
+
+        <div class="split-visual reveal" aria-label="Example of a brief and the matches it produces">
+          <div class="brief-card">
+            <div class="brief-label">Your brief, in your words</div>
+            <p class="brief-text">"2-bed flat with outdoor space, 10 minutes from a Victoria line stop, under £2,300 a month."</p>
+            <div class="brief-status"><span class="scan-dot"></span>Scanning every source, daily</div>
+          </div>
+
+          <div class="match-card">
+            <div class="match-top">
+              <span class="match-fit">Strong match</span>
+              <span class="match-source">Example · source always shown</span>
+            </div>
+            <div class="match-title">Two-bed garden flat, Brixton SW2</div>
+            <ul class="match-why">
+              <li>Private garden, south facing</li>
+              <li>6 min walk to Brixton station</li>
+              <li>£2,150 a month</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RANKED BY FIT ============ -->
+    <section class="section ranked">
+      <div class="container">
+        <div class="ranked-head reveal">
+          <h2>Ranked by fit.<br />Never by fees.</h2>
+          <p>Portals rank listings by who pays them. We rank them by how well they match you, and we show our working.</p>
+        </div>
+
+        <div class="bento">
+          <div class="bento-cell bento-wide reveal">
+            <h3>Fit comes first</h3>
+            <p>The home that matches your brief best sits at the top. No promoted listings, no featured slots, no one buying their way above a better home.</p>
+          </div>
+          <div class="bento-cell bento-amber reveal">
+            <h3>See the source</h3>
+            <p>Every match shows exactly where the listing came from, so you can verify it yourself.</p>
+          </div>
+          <div class="bento-cell bento-icon reveal">
+            <img src="assets/Icon.svg" alt="" width="56" height="56" class="bento-mark" />
+            <h3>See the why</h3>
+            <p>Every match explains why it was picked, point by point, against your brief.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EMAIL CAPTURE ============ -->
+    <section class="section join" id="join">
+      <div class="join-glow" aria-hidden="true"></div>
+      <div class="container join-inner">
+        <p class="eyebrow reveal">Founding members</p>
+        <h2 class="reveal">Be one of the first 100 in the UK.</h2>
+        <p class="join-sub reveal">We're launching with just 100 founding members, so every early match gets real attention. When those places are gone, the doors close until we open up more widely.</p>
+        <ul class="join-perks reveal">
+          <li>First in when early access opens</li>
+          <li>See new matches before anyone else</li>
+          <li>Help shape what we build next</li>
+        </ul>
+
+        <div class="form-wrap reveal">
+          <div class="form-tabs" role="tablist" aria-label="Choose who you are">
+            <button class="form-tab is-active" id="tab-mover" role="tab" aria-selected="true" aria-controls="form-mover" type="button">I'm looking for a home</button>
+            <button class="form-tab" id="tab-agent" role="tab" aria-selected="false" aria-controls="form-agent" type="button">I'm an agent or agency</button>
+          </div>
+
+          <form class="capture-form is-active" id="form-mover" role="tabpanel" aria-labelledby="tab-mover" novalidate>
+            <div class="field">
+              <label for="mover-email">Email address</label>
+              <input id="mover-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              <p class="field-error" hidden>Enter a valid email address.</p>
+            </div>
+            <div class="field">
+              <label for="mover-area">Where are you looking? <span class="optional">optional</span></label>
+              <input id="mover-area" name="area" type="text" autocomplete="off" placeholder="e.g. Manchester, Leeds, south London" />
+            </div>
+            <button class="btn btn-primary btn-block" type="submit">Claim my founding place</button>
+            <p class="form-note">No spam. One email when your early access opens.</p>
+          </form>
+
+          <form class="capture-form" id="form-agent" role="tabpanel" aria-labelledby="tab-agent" novalidate hidden>
+            <div class="field">
+              <label for="agent-name">Your name</label>
+              <input id="agent-name" name="name" type="text" autocomplete="name" placeholder="Full name" required />
+              <p class="field-error" hidden>Enter your name.</p>
+            </div>
+            <div class="field">
+              <label for="agent-company">Agency</label>
+              <input id="agent-company" name="company" type="text" autocomplete="organization" placeholder="Agency name" required />
+              <p class="field-error" hidden>Enter your agency name.</p>
+            </div>
+            <div class="field">
+              <label for="agent-email">Work email</label>
+              <input id="agent-email" name="email" type="email" autocomplete="email" placeholder="you@agency.co.uk" required />
+              <p class="field-error" hidden>Enter a valid email address.</p>
+            </div>
+            <button class="btn btn-primary btn-block" type="submit">Register my agency</button>
+            <p class="form-note">We'll be in touch about listing with Property Scanner at launch.</p>
+          </form>
+
+          <div class="form-success" hidden>
+            <img src="assets/Icon.svg" alt="" width="48" height="48" />
+            <h3>You're on the list.</h3>
+            <p>We'll email you the moment your early access opens.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img src="assets/PropertyScanner_dark.svg" alt="Property Scanner" width="180" height="63" />
+      <p>© 2026 Property Scanner. London, United Kingdom.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Property Scanner · Scan every home. Miss nothing.</title>
+  <meta name="description" content="Property Scanner reads every listing, survey and price history so you can filter out the noise and see only the homes worth your time." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" href="assets/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preload" href="assets/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="preview.css" />
+</head>
+<body>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <img class="hero-photo" src="assets/preview/hero-house.jpg" alt="" />
+    <div class="hero-scrim" aria-hidden="true"></div>
+
+    <nav class="nav">
+      <a class="nav-logo" href="index.html">
+        <img src="assets/PropertyScanner_dark.svg" alt="Property Scanner" width="168" height="59" />
+      </a>
+      <div class="nav-pill" role="navigation" aria-label="Main">
+        <a class="nav-item is-active" href="preview.html" aria-current="page">
+          <img src="assets/preview/icon-nav-home.svg" alt="" width="17" height="17" />Home</a>
+        <a class="nav-item" href="#"><img src="assets/preview/icon-nav-search.svg" alt="" width="17" height="17" />Search</a>
+        <a class="nav-item" href="#"><img src="assets/preview/icon-nav-heart.svg" alt="" width="17" height="17" />Saved</a>
+        <a class="nav-item" href="#"><img src="assets/preview/icon-nav-user.svg" alt="" width="17" height="17" />Account</a>
+      </div>
+      <div class="nav-right">
+        <a href="index.html">About</a>
+        <a href="index.html#join">For Agents</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Scan every home.<br />Miss nothing.</h1>
+      <p>Property Scanner reads every listing, survey and price history so you can filter out the noise and see only the homes worth your time.</p>
+      <form class="hero-search" role="search" onsubmit="return false;">
+        <input type="text" placeholder="3 bed with a garden, under £450k, 40 mins to King's Cross" aria-label="Describe the home you're looking for" />
+        <button type="submit" aria-label="Search">
+          <img src="assets/preview/icon-arrow-dark.svg" alt="" width="24" height="24" />
+        </button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ BENTO ============ -->
+    <section class="bento-section">
+      <div class="container">
+        <div class="bento-head">
+          <span class="pill-eyebrow">How it works</span>
+          <h2>Search the way you actually think about homes</h2>
+        </div>
+        <div class="bento">
+          <div class="bento-row">
+            <div class="bcell bcell-wide">
+              <div class="bcell-copy">
+                <h3>Cut the noise, not the options</h3>
+                <p>Hide basement flats, surface renovation projects, and keep only the homes that match how you actually live.</p>
+              </div>
+              <div class="mini-card sliders" aria-hidden="true">
+                <div class="slider-row">
+                  <span class="s-label">Area</span><span class="s-range">0 – 5,000+ sqft</span>
+                  <div class="s-track"><div class="s-fill" style="width:58%"></div><span class="s-knob" style="left:-3%"></span><span class="s-knob" style="left:55%"></span></div>
+                </div>
+                <div class="slider-row">
+                  <span class="s-label">Price per sqft</span><span class="s-range">£0 – £4,000+</span>
+                  <div class="s-track"><div class="s-fill" style="width:42%"></div><span class="s-knob" style="left:-3%"></span><span class="s-knob" style="left:39%"></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="bcell">
+              <div class="mini-card chart" aria-hidden="true">
+                <div class="chart-head"><span class="s-label">Price per sqft</span><span class="s-range">£986 avg.</span></div>
+                <div class="chart-bars">
+                  <div class="cb"><span class="cb-val">£400</span><div class="cb-bar" style="height:36px"></div><span class="cb-cap">Lowest</span></div>
+                  <div class="cb"><span class="cb-val cb-strong">£770</span><div class="cb-bar cb-amber" style="height:70px"></div><span class="cb-cap">This home</span></div>
+                  <div class="cb"><span class="cb-val">£1,076</span><div class="cb-bar" style="height:92px"></div><span class="cb-cap">Highest</span></div>
+                </div>
+              </div>
+              <div class="bcell-copy">
+                <h3>Know the real price</h3>
+                <p>See price per sqft against everything nearby before you view.</p>
+              </div>
+            </div>
+          </div>
+          <div class="bento-row bento-row-2">
+            <div class="bcell bcell-dark">
+              <p class="big-stat">1.2M</p>
+              <p class="stat-line">listings re-scanned every night</p>
+              <p class="stat-sub">Price cuts, new surveys and planning applications land in your feed the morning they happen.</p>
+            </div>
+            <div class="bcell bcell-wide">
+              <div class="bcell-copy">
+                <h3>Search by commute, not postcode</h3>
+                <p>Type "40 mins to Old Street" and discover neighbourhoods you would never have thought to look in.</p>
+              </div>
+              <div class="mini-card commute" aria-hidden="true">
+                <span class="s-label">Travel time</span>
+                <div class="chip-row">
+                  <span class="chip">15 min</span><span class="chip chip-amber">30 min</span><span class="chip">45 min</span><span class="chip">1 hr</span><span class="chip">1.5 hr</span>
+                </div>
+                <span class="s-label">Transport</span>
+                <div class="chip-row">
+                  <span class="chip chip-sm chip-dark">Public transport</span><span class="chip chip-sm">Walk</span><span class="chip chip-sm">Cycle</span><span class="chip chip-sm">Drive</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RENOVATION POTENTIAL ============ -->
+    <section class="row-section">
+      <div class="container">
+        <div class="row-head">
+          <h2>Renovation potential</h2>
+          <a class="see-all" href="#">See all<img src="assets/preview/icon-arrow-amber.svg" alt="" width="16" height="16" /></a>
+        </div>
+        <div class="cards">
+          <article class="pcard">
+            <div class="pcard-photo">
+              <img src="assets/preview/reno-1.jpg" alt="Terraced house on Langley Street, Stoke-on-Trent" />
+              <span class="badge">Low price per sqft</span>
+              <button class="heart" type="button" aria-label="Save this home"><img src="assets/preview/icon-heart-card.svg" alt="" width="17" height="17" /></button>
+            </div>
+            <h3>Langley Street, Stoke-on-Trent</h3>
+            <p class="price">£130,000</p>
+            <div class="specs">
+              <span><img class="flip-y" src="assets/preview/icon-bed.svg" alt="" width="15" height="15" />2 bed</span>
+              <span><img class="flip-y" src="assets/preview/icon-bath.svg" alt="" width="15" height="15" />1 bath</span>
+              <span><img src="assets/preview/icon-home.svg" alt="" width="15" height="15" />Terraced</span>
+              <span><img src="assets/preview/icon-ruler.svg" alt="" width="15" height="15" />£176/sqft</span>
+            </div>
+            <div class="tags"><span>Period Property</span><span>Open-Plan Kitchen</span><span>Downstairs Toilet</span></div>
+          </article>
+          <article class="pcard">
+            <div class="pcard-photo">
+              <img src="assets/preview/reno-2.jpg" alt="Maisonette on Windmill Rise, Kingston upon Thames" />
+              <button class="heart" type="button" aria-label="Save this home"><img src="assets/preview/icon-heart-card.svg" alt="" width="17" height="17" /></button>
+            </div>
+            <h3>Windmill Rise, Kingston upon Thames</h3>
+            <p class="price">£220,000</p>
+            <div class="specs">
+              <span><img class="flip-y" src="assets/preview/icon-bed.svg" alt="" width="15" height="15" />1 bed</span>
+              <span><img class="flip-y" src="assets/preview/icon-bath.svg" alt="" width="15" height="15" />1 bath</span>
+              <span><img src="assets/preview/icon-home.svg" alt="" width="15" height="15" />Maisonette</span>
+            </div>
+            <div class="tags"><span>Renovation Needed</span><span>Late Modern</span><span>Open-Plan Kitchen</span></div>
+          </article>
+          <article class="pcard">
+            <div class="pcard-photo">
+              <img src="assets/preview/reno-3.jpg" alt="Detached house on Sussex Road, Brentwood" />
+              <span class="badge">Low price per sqft</span>
+              <button class="heart" type="button" aria-label="Save this home"><img src="assets/preview/icon-heart-card.svg" alt="" width="17" height="17" /></button>
+            </div>
+            <h3>Sussex Road, Brentwood</h3>
+            <p class="price">£600,000</p>
+            <div class="specs">
+              <span><img class="flip-y" src="assets/preview/icon-bed.svg" alt="" width="15" height="15" />3 bed</span>
+              <span><img class="flip-y" src="assets/preview/icon-bath.svg" alt="" width="15" height="15" />1 bath</span>
+              <span><img src="assets/preview/icon-home.svg" alt="" width="15" height="15" />Detached</span>
+              <span><img src="assets/preview/icon-ruler.svg" alt="" width="15" height="15" />£441/sqft</span>
+            </div>
+            <div class="tags"><span>Renovation Needed</span><span>Exposed Brickwork</span><span>Garage</span></div>
+          </article>
+          <article class="pcard">
+            <div class="pcard-photo">
+              <img src="assets/preview/reno-4.jpg" alt="Semi-detached house on Beresford Avenue, Ashbourne" />
+              <button class="heart" type="button" aria-label="Save this home"><img src="assets/preview/icon-heart-card.svg" alt="" width="17" height="17" /></button>
+            </div>
+            <h3>Beresford Avenue, Ashbourne</h3>
+            <p class="price">£300,000</p>
+            <div class="specs">
+              <span><img class="flip-y" src="assets/preview/icon-bed.svg" alt="" width="15" height="15" />3 bed</span>
+              <span><img class="flip-y" src="assets/preview/icon-bath.svg" alt="" width="15" height="15" />1 bath</span>
+              <span><img src="assets/preview/icon-home.svg" alt="" width="15" height="15" />Semi-Detached</span>
+              <span><img src="assets/preview/icon-ruler.svg" alt="" width="15" height="15" />£334/sqft</span>
+            </div>
+            <div class="tags"><span>Early Modern</span><span>Off-Street Parking</span><span>Kitchen Diner</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOMES WITH CHARACTER ============ -->
+    <section class="row-section">
+      <div class="container">
+        <div class="row-head"><h2>Homes with character</h2></div>
+        <div class="tiles">
+          <a class="tile" href="#"><img src="assets/preview/tile-cottages.jpg" alt="A stone cottage" /><div class="tile-scrim"></div><div class="tile-copy"><h3>Cottages</h3><p>100+ homes</p></div></a>
+          <a class="tile" href="#"><img src="assets/preview/tile-period.jpg" alt="A period home" /><div class="tile-scrim"></div><div class="tile-copy"><h3>Period charm</h3><p>100+ homes</p></div></a>
+          <a class="tile" href="#"><img src="assets/preview/tile-listed.jpg" alt="A grade listed building" /><div class="tile-scrim"></div><div class="tile-copy"><h3>Grade listed</h3><p>100+ homes</p></div></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ UNIQUE FEATURES ============ -->
+    <section class="row-section">
+      <div class="container">
+        <div class="row-head"><h2>Unique features</h2></div>
+        <div class="tiles">
+          <a class="tile" href="#"><img src="assets/preview/tile-light.jpg" alt="A bright naturally lit living room" /><div class="tile-scrim"></div><div class="tile-copy"><h3>Natural light</h3><p>100+ homes</p></div></a>
+          <a class="tile" href="#"><img src="assets/preview/tile-ceilings.jpg" alt="A room with high ceilings" /><div class="tile-scrim"></div><div class="tile-copy"><h3>High ceilings</h3><p>100+ homes</p></div></a>
+          <a class="tile" href="#"><img src="assets/preview/tile-crittall.jpg" alt="A home with Crittall windows" /><div class="tile-scrim"></div><div class="tile-copy"><h3>Crittall windows</h3><p>100+ homes</p></div></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AMAZING VIEWS ============ -->
+    <section class="row-section">
+      <div class="container">
+        <div class="row-head">
+          <h2>Amazing views</h2>
+          <a class="see-all" href="#">See all<img src="assets/preview/icon-arrow-amber.svg" alt="" width="16" height="16" /></a>
+        </div>
+        <div class="cards">
+          <article class="pcard">
+            <div class="pcard-photo">
+              <img src="assets/preview/view-1.jpg" alt="Cottage at Chimney Bank, Rosedale" />
+              <button class="heart" type="button" aria-label="Save this home"><img src="assets/preview/icon-heart-card.svg" alt="" width="17" height="17" /></button>
+            </div>
+            <h3>Chimney Bank Cottages, Rosedale</h3>
+            <p class="price">£385,000</p>
+            <div class="specs">
+              <span><img class="flip-y" src="assets/preview/icon-bed.svg" alt="" width="15" height="15" />3 bed</span>
+              <span><img class="flip-y" src="assets/preview/icon-bath.svg" alt="" width="15" height="15" />1 bath</span>
+              <span><img src="assets/preview/icon-home.svg" alt="" width="15" height="15" />Detached</span>
+            </div>
+            <div class="tags"><span>Patio</span><span>Off-Street Parking</span></div>
+          </article>
+          <article class="pcard">
+            <div class="pcard-photo">
+              <img src="assets/preview/view-2.jpg" alt="House at Plane Tree Nest, Halifax" />
+              <button class="heart" type="button" aria-label="Save this home"><img src="assets/preview/icon-heart-card.svg" alt="" width="17" height="17" /></button>
+            </div>
+            <h3>Plane Tree Nest, Halifax</h3>
+            <p class="price">£167,500</p>
+            <div class="specs">
+              <span><img class="flip-y" src="assets/preview/icon-bed.svg" alt="" width="15" height="15" />3 bed</span>
+              <span><img class="flip-y" src="assets/preview/icon-bath.svg" alt="" width="15" height="15" />1 bath</span>
+              <span><img src="assets/preview/icon-home.svg" alt="" width="15" height="15" />Terraced</span>
+            </div>
+            <div class="tags"><span>Fireplace</span><span>Hill View</span><span>Breakfast Bar</span></div>
+          </article>
+          <article class="pcard">
+            <div class="pcard-photo">
+              <img src="assets/preview/view-3.jpg" alt="House on Meeting Street, Appledore" />
+              <span class="badge">Low price per sqft</span>
+              <button class="heart" type="button" aria-label="Save this home"><img src="assets/preview/icon-heart-card.svg" alt="" width="17" height="17" /></button>
+            </div>
+            <h3>Meeting Street, Appledore</h3>
+            <p class="price">£1,500,000</p>
+            <div class="specs">
+              <span><img class="flip-y" src="assets/preview/icon-bed.svg" alt="" width="15" height="15" />10 bed</span>
+              <span><img class="flip-y" src="assets/preview/icon-bath.svg" alt="" width="15" height="15" />9 bath</span>
+              <span><img src="assets/preview/icon-home.svg" alt="" width="15" height="15" />Detached</span>
+              <span><img src="assets/preview/icon-ruler.svg" alt="" width="15" height="15" />£246/sqft</span>
+            </div>
+            <div class="tags"><span>Open-Plan Kitchen</span><span>River View</span><span>Kitchen Diner</span></div>
+          </article>
+          <article class="pcard">
+            <div class="pcard-photo">
+              <img src="assets/preview/view-4.jpg" alt="House in Middlesmoor, Harrogate" />
+              <button class="heart" type="button" aria-label="Save this home"><img src="assets/preview/icon-heart-card.svg" alt="" width="17" height="17" /></button>
+            </div>
+            <h3>Middlesmoor, Harrogate</h3>
+            <p class="price">£1,595,000</p>
+            <div class="specs">
+              <span><img class="flip-y" src="assets/preview/icon-bed.svg" alt="" width="15" height="15" />3 bed</span>
+              <span><img class="flip-y" src="assets/preview/icon-bath.svg" alt="" width="15" height="15" />1 bath</span>
+              <span><img src="assets/preview/icon-home.svg" alt="" width="15" height="15" />Detached</span>
+              <span><img src="assets/preview/icon-ruler.svg" alt="" width="15" height="15" />£288/sqft</span>
+            </div>
+            <div class="tags"><span>Ensuite Bathroom</span><span>Underfloor Heating</span><span>Hill View</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ARCHITECTURAL EYE CANDY ============ -->
+    <section class="row-section">
+      <div class="container">
+        <div class="row-head"><h2>Architectural eye candy</h2></div>
+        <div class="tiles">
+          <a class="tile" href="#"><img src="assets/preview/tile-remote.jpg" alt="A remote home in open landscape" /><div class="tile-scrim"></div><div class="tile-copy"><h3>Remote homes</h3><p>100+ homes</p></div></a>
+          <a class="tile" href="#"><img src="assets/preview/tile-maximalism.jpg" alt="A colourful maximalist interior" /><div class="tile-scrim"></div><div class="tile-copy"><h3>Maximalism</h3><p>100+ homes</p></div></a>
+          <a class="tile" href="#"><img src="assets/preview/tile-instagram.jpg" alt="A styled photogenic interior" /><div class="tile-scrim"></div><div class="tile-copy"><h3>Instagrammable interiors</h3><p>100+ homes</p></div></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="pfooter">
+    <div class="container">
+      <div class="flinks">
+        <div class="fcol">
+          <h4>Places to live</h4>
+          <a href="#">Browse places in the U.K.</a><a href="#">London homes for sale</a><a href="#">Manchester homes for sale</a><a href="#">Bristol homes for sale</a><a href="#">Brighton homes for sale</a><a href="#">Birmingham homes for sale</a><a href="#">Edinburgh homes for sale</a><a href="#">Oxford homes for sale</a>
+        </div>
+        <div class="fcol">
+          <h4>Property types</h4>
+          <a href="#">Flats for sale</a><a href="#">Terraced homes for sale</a><a href="#">Semi-detached homes for sale</a><a href="#">Detached homes for sale</a><a href="#">Bungalows for sale</a><a href="#">Land for sale</a><a href="#">Converted churches for sale</a><a href="#">Houseboats for sale</a>
+        </div>
+        <div class="fcol">
+          <h4>Lifestyle searches</h4>
+          <a href="#">Cottages for sale</a><a href="#">Period properties for sale</a><a href="#">Modern homes for sale</a><a href="#">Character properties for sale</a><a href="#">Cosmetically dated homes</a><a href="#">Derelict homes for sale</a><a href="#">Equestrian properties for sale</a><a href="#">Homes with a garden</a>
+        </div>
+        <div class="fcol">
+          <h4>Property Scanner</h4>
+          <a href="index.html">About</a><a href="#">Blog</a><a href="#">Careers</a><a href="index.html#join">For agents</a><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookie policy</a><a href="#">Takedown request</a>
+        </div>
+      </div>
+      <div class="fbottom">
+        <div class="fbottom-left">
+          <img src="assets/PropertyScanner_master.svg" alt="Property Scanner" width="132" height="38" />
+          <p>© 2026 Property Scanner Ltd. All rights reserved.</p>
+        </div>
+        <div class="fbottom-right">
+          <a class="store-btn" href="#" aria-label="Download on the App Store"><span class="store-dot" aria-hidden="true"></span><span class="store-copy"><small>Download on the</small>App Store</span></a>
+          <a class="store-btn" href="#" aria-label="Get it on Google Play"><span class="store-dot" aria-hidden="true"></span><span class="store-copy"><small>Get it on</small>Google Play</span></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
